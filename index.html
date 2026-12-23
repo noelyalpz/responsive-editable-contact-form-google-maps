@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+
+  <!-- Conecta esta página con su hoja de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="contacto">
+
+    <!-- Panel izquierdo: introducción y formulario -->
+    <section class="contacto__contenido">
+      <header class="contacto__encabezado">
+        <p class="contacto__etiqueta">Contacto</p>
+        <h1>Hablemos</h1>
+        <p>
+        ¿En qué podemos ayudarte? Completá el formulario y nos pondremos en contacto a la brevedad.
+        </p>
+      </header>
+
+      <!-- El formulario todavía no envía mensajes a ningún servicio -->
+      <form class="formulario" action="#" method="post">
+
+        <div class="formulario__campo">
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="formulario__campo">
+          <label for="correo">Correo electrónico</label>
+          <input
+            type="email"
+            id="correo"
+            name="correo"
+            placeholder="tu@correo.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="formulario__campo">
+          <label for="telefono">Teléfono <span>(opcional)</span></label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="+54 341 000 0000"
+            autocomplete="tel"
+          >
+        </div>
+
+        <div class="formulario__campo">
+          <label for="motivo">Motivo</label>
+          <select id="motivo" name="motivo" required>
+            <option value="" selected disabled>Elegí una opción</option>
+            <option value="consulta">Consulta general</option>
+            <option value="presupuesto">Presupuesto</option>
+            <option value="otro">Otro motivo</option>
+          </select>
+        </div>
+
+        <div class="formulario__campo formulario__campo--completo">
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="5"
+            placeholder="Escribí tu mensaje"
+            required
+          ></textarea>
+        </div>
+
+        <button class="formulario__boton" type="submit">
+          Enviar mensaje
+        </button>
+      </form>
+    </section>
+
+    <!-- Panel derecho: aquí se podrá insertar el mapa de Google Maps -->
+    <section class="contacto__mapa" aria-label="Ubicación">
+      <!-- Mapa de ejemplo centrado en la Torre Eiffel -->
+
+      <!-- El iframe de Google Maps se puede reemplazar con la ubicación de tu negocio -->
+<iframe
+  class="mapa__iframe"
+  src="https://maps.google.com/maps?q=Eiffel%20Tower%2C%20Paris&t=&z=15&ie=UTF8&iwloc=&output=embed"
+  title="Mapa de la Torre Eiffel, París"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+  allowfullscreen
+></iframe>
+      <div class="mapa__aviso">
+        <h2>Nuestra ubicación</h2>
+        <p>Agregá aquí la dirección de tu negocio.</p>
+        <a href="#" target="_blank" rel="noopener noreferrer">
+          Abrir en Google Maps →
+        </a>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
